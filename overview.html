@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Overview - Four Seasons Hotel Mumbai</title>
+    <meta name="description"
+        content="Experience luxury at Four Seasons Hotel Mumbai with spacious accommodations, world-class dining, and exceptional service.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Cormorant+Garamond:wght@300;400;500&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <nav class="main-nav">
+        <div class="nav-container">
+            <a href="index.html" class="brand-logo">
+                <div class="logo-icon">
+                    <span class="logo-text">TH</span>
+                </div>
+                <div class="brand-name">
+                    <span class="brand-title">TheHollyWood</span>
+                    <span class="brand-subtitle">LUXURY HOTEL</span>
+                </div>
+            </a>
+
+            <div class="nav-links">
+                <a href="overview.html" class="active">Overview</a>
+                <a href="accommodations.html">Accommodations</a>
+                <a href="offers.html">Offers</a>
+                <a href="experiences.html">Experiences</a>
+                <a href="index.html">Dining</a>
+            </div>
+
+            <a href="#rates" class="btn-book">Book Now</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Booking Widget -->
+    <section class="overview-hero">
+        <img src="hero-rooftop.jpg" alt="Four Seasons Hotel Mumbai">
+
+        <!-- Booking Widget Overlay -->
+        <div class="booking-widget-overlay">
+            <div class="booking-widget">
+                <button class="hide-widget">HIDE</button>
+                <form class="booking-form">
+                    <div class="booking-row">
+                        <div class="booking-field">
+                            <label>CHECK IN — CHECK OUT</label>
+                            <input type="text" value="11/24/2025 - 11/25/2025" readonly>
+                        </div>
+                        <div class="booking-field">
+                            <label>GUESTS</label>
+                            <select>
+                                <option>1 Room - 1 Adult</option>
+                                <option>1 Room - 2 Adults</option>
+                                <option>2 Rooms - 2 Adults</option>
+                            </select>
+                        </div>
+                        <div class="booking-field">
+                            <label>PROMO</label>
+                            <input type="text" placeholder="Promo Code">
+                        </div>
+                        <button type="submit" class="btn-primary">CHECK RATES</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <div class="hero-overlay">
+            <div class="overview-hero-content">
+                <p class="hero-label">Four Seasons Hotel</p>
+                <h1 class="hero-title">MUMBAI</h1>
+                <p class="hero-address">1/136, DR. E. MOSES ROAD, 400 018 WORLI, MUMBAI, INDIA</p>
+                <div class="hero-actions">
+                    <a href="tel:912269828000" class="hero-link">91 (22) 6982 8000</a>
+                    <a href="#location" class="hero-link">LOCATION</a>
+                    <a href="#contact" class="hero-link">CONTACT US</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Accommodations Section -->
+    <section class="accommodations-section" id="accommodations">
+        <h2>ACCOMMODATIONS</h2>
+        <div class="rooms-carousel">
+            <div class="room-card">
+                <div class="room-image">
+                    <img src="sanqi.jpg" alt="Deluxe Room">
+                </div>
+                <h3>DELUXE SEA-VIEW ROOM</h3>
+                <p>Floor-to-ceiling windows fill this spacious guest room with natural light and beckoning views of the
+                    Arabian Sea.</p>
+            </div>
+            <div class="room-card">
+                <div class="room-image">
+                    <img src="inroom.jpg" alt="Premier Room">
+                </div>
+                <h3>PREMIER ROOM</h3>
+                <p>Relax in contemporary style with modern amenities and elegant furnishings designed for your comfort.
+                </p>
+            </div>
+            <div class="room-card">
+                <div class="room-image">
+                    <img src="takeaway.jpg" alt="Suite">
+                </div>
+                <h3>EXECUTIVE SUITE</h3>
+                <p>Experience elevated luxury with separate living areas and panoramic city views.</p>
+            </div>
+            <div class="room-card">
+                <div class="room-image">
+                    <img src="opus.jpg" alt="Presidential Suite">
+                </div>
+                <h3>PRESIDENTIAL SUITE</h3>
+                <p>The ultimate in luxury accommodations with expansive living spaces and world-class amenities.</p>
+            </div>
+        </div>
+        <div class="carousel-nav">
+            <button class="carousel-prev">‹</button>
+            <span class="carousel-indicator">1 / 5</span>
+            <button class="carousel-next">›</button>
+        </div>
+    </section>
+
+    <!-- Featured Offers -->
+    <section class="offers-section" id="offers">
+        <div class="offers-header">
+            <h2>FEATURED OFFERS</h2>
+            <a href="#all-offers" class="view-all">ALL OFFERS</a>
+        </div>
+        <div class="offers-grid">
+            <div class="offer-card">
+                <div class="offer-image">
+                    <img src="inroom.jpg" alt="Bed and Breakfast">
+                </div>
+                <div class="offer-content">
+                    <h3>BED AND BREAKFAST</h3>
+                    <a href="#offer-1" class="offer-link">VIEW OFFER</a>
+                </div>
+            </div>
+            <div class="offer-card">
+                <div class="offer-image">
+                    <img src="opus.jpg" alt="Business Traveller Package">
+                </div>
+                <div class="offer-content">
+                    <h3>BUSINESS TRAVELLER PACKAGE</h3>
+                    <a href="#offer-2" class="offer-link">VIEW OFFER</a>
+                </div>
+            </div>
+            <div class="offer-card dark">
+                <div class="offer-image">
+                    <img src="takeaway.jpg" alt="Experience More">
+                </div>
+                <div class="offer-content">
+                    <h3>EXPERIENCE MORE - HOTEL CREDIT</h3>
+                    <a href="#offer-3" class="offer-link">VIEW OFFER →</a>
+                </div>
+            </div>
+            <div class="offer-card">
+                <div class="offer-image">
+                    <img src="sanqi.jpg" alt="Room Rate">
+                </div>
+                <div class="offer-content">
+                    <h3>ROOM RATE</h3>
+                    <a href="#offer-4" class="offer-link">VIEW OFFER</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Discover Mumbai Quote Section -->
+    <section class="quote-section">
+        <div class="quote-content">
+            <h2 class="section-title">DISCOVER MUMBAI</h2>
+            <blockquote>
+                <p>"Mumbai is an intricate city overflowing with culture and unmatched energy. With numerous
+                    restaurants, divergent tourist spots and buzzing nightlife, it truly lives up to its name of Maximum
+                    City."</p>
+                <cite>
+                    <span class="author">PRAVEEN SURYAVANSHI</span>
+                    <span class="role">DIRECTOR OF ROOMS</span>
+                </cite>
+            </blockquote>
+        </div>
+    </section>
+
+    <!-- Social/Instagram Section -->
+    <section class="social-section">
+        <div class="social-content">
+            <p>Visit @fsmumbai and #fsmumbai to discover unforgettable guest experiences at Four Seasons Hotel Mumbai.
+            </p>
+            <div class="social-image-grid">
+                <div class="social-image">
+                    <img src="hero-rooftop.jpg" alt="Instagram post">
+                    <div class="social-overlay">
+                        <span class="instagram-handle">@SEBASTIAAN_LAAN</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Residences Promo -->
+    <section class="residences-section">
+        <div class="residences-image">
+            <img src="opus.jpg" alt="Residences">
+        </div>
+        <div class="residences-content">
+            <h3>RESIDENCES AVAILABLE FOR PURCHASE</h3>
+            <p>Redefining the meaning of luxury living.</p>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-logo">
+                <svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M30 3L3 17V43L30 57L57 43V17L30 3Z" stroke="white" stroke-width="0.5" fill="none" />
+                    <path d="M30 17L17 24V36L30 43L43 36V24L30 17Z" stroke="white" stroke-width="0.5" fill="none" />
+                </svg>
+                <h2>FOUR SEASONS</h2>
+            </div>
+
+            <div class="footer-links">
+                <div class="footer-column">
+                    <h3>About</h3>
+                    <ul>
+                        <li><a href="#about">ABOUT US</a></li>
+                        <li><a href="#good">FOUR SEASONS FOR GOOD</a></li>
+                        <li><a href="#safety">HEALTH AND SAFETY</a></li>
+                        <li><a href="#careers">CAREERS</a></li>
+                        <li><a href="#contact">CONTACT US</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Reservations</h3>
+                    <ul>
+                        <li><a href="#invoice">REQUEST AN INVOICE</a></li>
+                        <li><a href="#find">FIND A RESERVATION</a></li>
+                        <li><a href="#email">EMAIL PREFERENCES</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h3>News</h3>
+                    <ul>
+                        <li><a href="#press">PRESS ROOM</a></li>
+                        <li><a href="#openings">NEW OPENINGS</a></li>
+                        <li><a href="#magazine">MAGAZINE</a></li>
+                        <li><a href="#newsletter">NEWSLETTER</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h3>More</h3>
+                    <ul>
+                        <li><a href="#jet">PRIVATE JET</a></li>
+                        <li><a href="#yachts">YACHTS</a></li>
+                        <li><a href="#residences">RESIDENCES</a></li>
+                        <li><a href="#villas">VILLA & RESIDENCE RENTALS</a></li>
+                        <li><a href="#gifts">GIFT CARDS</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-social">
+                <a href="https://facebook.com" target="_blank" aria-label="Facebook">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" stroke="white"
+                            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                </a>
+                <a href="https://instagram.com" target="_blank" aria-label="Instagram">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5" stroke="white" stroke-width="1.5" />
+                        <circle cx="12" cy="12" r="4" stroke="white" stroke-width="1.5" />
+                        <circle cx="17.5" cy="6.5" r="1" fill="white" />
+                    </svg>
+                </a>
+                <a href="https://youtube.com" target="_blank" aria-label="YouTube">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <path
+                            d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"
+                            stroke="white" stroke-width="1.5" />
+                        <polygon points="9.75,15.02 15.5,11.75 9.75,8.48" fill="white" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

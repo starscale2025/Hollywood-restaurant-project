@@ -1,0 +1,1059 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accommodations - Four Seasons Hotel Mumbai</title>
+    <meta name="description"
+        content="Explore our luxurious guest rooms and suites at Four Seasons Hotel Mumbai, featuring elegant designs inspired by Indian textiles and offering stunning city and sea views.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Cormorant+Garamond:wght@300;400;500&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <nav class="main-nav">
+        <div class="nav-container">
+            <a href="index.html" class="brand-logo">
+                <div class="logo-icon">
+                    <span class="logo-text">TH</span>
+                </div>
+                <div class="brand-name">
+                    <span class="brand-title">TheHollyWood</span>
+                    <span class="brand-subtitle">LUXURY HOTEL</span>
+                </div>
+            </a>
+
+            <div class="nav-links">
+                <a href="overview.html">Overview</a>
+                <a href="accommodations.html" class="active">Accommodations</a>
+                <a href="offers.html">Offers</a>
+                <a href="experiences.html">Experiences</a>
+                <a href="index.html">Dining</a>
+            </div>
+
+            <a href="#rates" class="btn-book">Book Now</a>
+        </div>
+    </nav>
+
+    <!-- Booking Widget at Top -->
+    <section class="accommodations-booking-bar">
+        <div class="booking-bar-container">
+            <div class="booking-bar-field">
+                <label>CHECK IN — CHECK OUT</label>
+                <input type="text" value="11/24/2025 - 11/25/2025" readonly>
+            </div>
+            <div class="booking-bar-field">
+                <label>GUESTS</label>
+                <select>
+                    <option>1 Room - 1 Adult</option>
+                    <option>1 Room - 2 Adults</option>
+                    <option>2 Rooms - 2 Adults</option>
+                </select>
+            </div>
+            <div class="booking-bar-field">
+                <label>PROMO</label>
+                <input type="text" placeholder="Promo Code">
+            </div>
+            <button class="btn-primary">CHECK RATES</button>
+        </div>
+    </section>
+
+    <!-- Introduction Section -->
+    <section class="accommodations-intro">
+        <div class="intro-content">
+            <p>Offering views of the city and the sea, our recently renovated hotel rooms and suites exude elegance and
+                sophistication, with designs inspired by the richness of Indian colours and textiles, paying homage to
+                the textile districts of Mumbai.</p>
+        </div>
+    </section>
+
+    <!-- Filter Tabs -->
+    <section class="accommodations-filters">
+        <div class="filters-container">
+            <div class="filter-tabs">
+                <button class="filter-tab active" data-category="all">VIEW ALL (19)</button>
+                <button class="filter-tab" data-category="guest-rooms">GUEST ROOMS (10)</button>
+                <button class="filter-tab" data-category="suites">SUITES (5)</button>
+                <button class="filter-tab" data-category="specialty">SPECIALTY SUITES (4)</button>
+            </div>
+            <div class="view-toggles">
+                <button class="view-toggle active" data-view="grid" aria-label="Grid view">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+                        <rect x="2" y="2" width="6" height="6" />
+                        <rect x="12" y="2" width="6" height="6" />
+                        <rect x="2" y="12" width="6" height="6" />
+                        <rect x="12" y="12" width="6" height="6" />
+                    </svg>
+                </button>
+                <button class="view-toggle" data-view="list" aria-label="List view">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+                        <rect x="2" y="3" width="16" height="2" />
+                        <rect x="2" y="9" width="16" height="2" />
+                        <rect x="2" y="15" width="16" height="2" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Guest Rooms Section -->
+    <section class="rooms-section" data-category="guest-rooms">
+        <div class="rooms-container">
+            <h2 class="section-heading">GUEST ROOMS (10)</h2>
+            <p class="section-description">Among the most spacious in Mumbai, our guest rooms are elevated on the
+                seventh to 32nd floors – providing more sunlight and enhanced views of the city and sea.</p>
+
+            <div class="rooms-grid">
+                <!-- Premier Sea-View Room -->
+                <div class="room-listing-card">
+                    <div class="room-listing-image">
+                        <img src="inroom.jpg" alt="Premier Sea-View Room">
+                        <div class="image-carousel-nav">
+                            <button class="carousel-prev-btn">‹</button>
+                            <span class="carousel-counter">1 / 9</span>
+                            <button class="carousel-next-btn">›</button>
+                        </div>
+                    </div>
+                    <div class="room-listing-content">
+                        <h3 class="room-listing-title">
+                            PREMIER SEA-VIEW ROOM
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                <path d="M6 4L10 8L6 12" stroke="currentColor" stroke-width="1.5" />
+                            </svg>
+                        </h3>
+                        <div class="room-listing-details">
+                            <div class="detail-item">
+                                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <rect x="2" y="6" width="14" height="8" stroke="currentColor" stroke-width="1" />
+                                    <path d="M2 8H16" stroke="currentColor" stroke-width="1" />
+                                </svg>
+                                <span>One king bed or two queen beds. One rollaway and one crib on request</span>
+                            </div>
+                            <div class="detail-item">
+                                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <rect x="3" y="3" width="12" height="12" stroke="currentColor" stroke-width="1" />
+                                    <path d="M3 9H15M9 3V15" stroke="currentColor" stroke-width="1" />
+                                </svg>
+                                <span>48 m2 (527 sq ft.)</span>
+                            </div>
+                            <div class="detail-item">
+                                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <circle cx="9" cy="6" r="2" stroke="currentColor" stroke-width="1" />
+                                    <path d="M5 14C5 11 7 10 9 10C11 10 13 11 13 14" stroke="currentColor"
+                                        stroke-width="1" />
+                                </svg>
+                                <span>2 adults, or 1 adult and 1 child</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Deluxe Room - Sea View -->
+                <div class="room-listing-card">
+                    <div class="room-listing-image">
+                        <img src="sanqi.jpg" alt="Deluxe Room - Sea View">
+                        <div class="image-carousel-nav">
+                            <button class="carousel-prev-btn">‹</button>
+                            <span class="carousel-counter">1 / 5</span>
+                            <button class="carousel-next-btn">›</button>
+                        </div>
+                    </div>
+                    <div class="room-listing-content">
+                        <h3 class="room-listing-title">
+                            DELUXE ROOM – SEA VIEW
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                <path d="M6 4L10 8L6 12" stroke="currentColor" stroke-width="1.5" />
+                            </svg>
+                        </h3>
+                        <div class="room-listing-details">
+                            <div class="detail-item">
+                                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <rect x="2" y="6" width="14" height="8" stroke="currentColor" stroke-width="1" />
+                                    <path d="M2 8H16" stroke="currentColor" stroke-width="1" />
+                                </svg>
+                                <span>One king or two twin beds. One rollaway and one crib on request</span>
+                            </div>
+                            <div class="detail-item">
+                                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <rect x="3" y="3" width="12" height="12" stroke="currentColor" stroke-width="1" />
+                                    <path d="M3 9H15M9 3V15" stroke="currentColor" stroke-width="1" />
+                                </svg>
+                                <span>48 m2 (527 sq ft.)</span>
+                            </div>
+                            <div class="detail-item">
+                                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <circle cx="9" cy="6" r="2" stroke="currentColor" stroke-width="1" />
+                                    <path d="M5 14C5 11 7 10 9 10C11 10 13 11 13 14" stroke="currentColor"
+                                        stroke-width="1" />
+                                </svg>
+                                <span>2 adults, or 1 adult and 1 child</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Deluxe Room -->
+                <div class="room-listing-card">
+                    <div class="room-listing-image">
+                        <img src="opus.jpg" alt="Deluxe Room">
+                        <div class="image-carousel-nav">
+                            <button class="carousel-prev-btn">‹</button>
+                            <span class="carousel-counter">1 / 9</span>
+                            <button class="carousel-next-btn">›</button>
+                        </div>
+                    </div>
+                    <div class="room-listing-content">
+                        <h3 class="room-listing-title">
+                            DELUXE ROOM
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                <path d="M6 4L10 8L6 12" stroke="currentColor" stroke-width="1.5" />
+                            </svg>
+                        </h3>
+                        <div class="room-listing-details">
+                            <div class="detail-item">
+                                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <rect x="2" y="6" width="14" height="8" stroke="currentColor" stroke-width="1" />
+                                    <path d="M2 8H16" stroke="currentColor" stroke-width="1" />
+                                </svg>
+                                <span>One king or two twin beds (twin bed option not bookable online, please call Hotel
+                                    to reserve)</span>
+                            </div>
+                            <div class="detail-item">
+                                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <rect x="3" y="3" width="12" height="12" stroke="currentColor" stroke-width="1" />
+                                    <path d="M3 9H15M9 3V15" stroke="currentColor" stroke-width="1" />
+                                </svg>
+                                <span>48 m2 (527 sq ft.)</span>
+                            </div>
+                            <div class="detail-item">
+                                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <circle cx="9" cy="6" r="2" stroke="currentColor" stroke-width="1" />
+                                    <path d="M5 14C5 11 7 10 9 10C11 10 13 11 13 14" stroke="currentColor"
+                                        stroke-width="1" />
+                                </svg>
+                                <span>2 adults, or 1 adult and 1 child</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Superior Room -->
+                <div class="room-listing-card">
+                    <div class="room-listing-image">
+                        <img src="takeaway.jpg" alt="Superior Room">
+                        <div class="image-carousel-nav">
+                            <button class="carousel-prev-btn">‹</button>
+                            <span class="carousel-counter">1 / 5</span>
+                            <button class="carousel-next-btn">›</button>
+                        </div>
+                    </div>
+                    <div class="room-listing-content">
+                        <h3 class="room-listing-title">
+                            SUPERIOR ROOM
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                <path d="M6 4L10 8L6 12" stroke="currentColor" stroke-width="1.5" />
+                            </svg>
+                        </h3>
+                        <div class="room-listing-details">
+                            <div class="detail-item">
+                                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <rect x="2" y="6" width="14" height="8" stroke="currentColor" stroke-width="1" />
+                                    <path d="M2 8H16" stroke="currentColor" stroke-width="1" />
+                                </svg>
+                                <span>One king bed</span>
+                            </div>
+                            <div class="detail-item">
+                                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <rect x="3" y="3" width="12" height="12" stroke="currentColor" stroke-width="1" />
+                                    <path d="M3 9H15M9 3V15" stroke="currentColor" stroke-width="1" />
+                                </svg>
+                                <span>36 m2 (388 sq ft.)</span>
+                            </div>
+                            <div class="detail-item">
+                                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <circle cx="9" cy="6" r="2" stroke="currentColor" stroke-width="1" />
+                                    <path d="M5 14C5 11 7 10 9 10C11 10 13 11 13 14" stroke="currentColor"
+                                        stroke-width="1" />
+                                </svg>
+                                <span>2 adults, or 1 adult and 1 child</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Premier City-View Room -->
+                <div class="room-listing-card">
+                    <div class="room-listing-image">
+                        <img src="inroom.jpg" alt="Premier City-View Room">
+                        <div class="image-carousel-nav">
+                            <button class="carousel-prev-btn">‹</button>
+                            <span class="carousel-counter">1 / 2</span>
+                            <button class="carousel-next-btn">›</button>
+                        </div>
+                    </div>
+                    <div class="room-listing-content">
+                        <h3 class="room-listing-title">
+                            PREMIER CITY-VIEW ROOM
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                <path d="M6 4L10 8L6 12" stroke="currentColor" stroke-width="1.5" />
+                            </svg>
+                        </h3>
+                        <div class="room-listing-details">
+                            <div class="detail-item">
+                                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <rect x="2" y="6" width="14" height="8" stroke="currentColor" stroke-width="1" />
+                                    <path d="M2 8H16" stroke="currentColor" stroke-width="1" />
+                                </svg>
+                                <span>One king bed, One rollaway and one crib on request</span>
+                            </div>
+                            <div class="detail-item">
+                                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <rect x="3" y="3" width="12" height="12" stroke="currentColor" stroke-width="1" />
+                                    <path d="M3 9H15M9 3V15" stroke="currentColor" stroke-width="1" />
+                                </svg>
+                                <span>56 m2 (492 sq ft.)</span>
+                            </div>
+                            <div class="detail-item">
+                                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <circle cx="9" cy="6" r="2" stroke="currentColor" stroke-width="1" />
+                                    <path d="M5 14C5 11 7 10 9 10C11 10 13 11 13 14" stroke="currentColor"
+                                        stroke-width="1" />
+                                </svg>
+                                <span>3 adults, or 1 adult and 2 children, or 2 adults and 1 child</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Classic Room -->
+                <div class="room-listing-card">
+                    <div class="room-listing-image">
+                        <img src="sanqi.jpg" alt="Classic Room">
+                        <div class="image-carousel-nav">
+                            <button class="carousel-prev-btn">‹</button>
+                            <span class="carousel-counter">1 / 6</span>
+                            <button class="carousel-next-btn">›</button>
+                        </div>
+                    </div>
+                    <div class="room-listing-content">
+                        <h3 class="room-listing-title">
+                            CLASSIC ROOM
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                <path d="M6 4L10 8L6 12" stroke="currentColor" stroke-width="1.5" />
+                            </svg>
+                        </h3>
+                        <div class="room-listing-details">
+                            <div class="detail-item">
+                                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <rect x="2" y="6" width="14" height="8" stroke="currentColor" stroke-width="1" />
+                                    <path d="M2 8H16" stroke="currentColor" stroke-width="1" />
+                                </svg>
+                                <span>One queen bed</span>
+                            </div>
+                            <div class="detail-item">
+                                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <rect x="3" y="3" width="12" height="12" stroke="currentColor" stroke-width="1" />
+                                    <path d="M3 9H15M9 3V15" stroke="currentColor" stroke-width="1" />
+                                </svg>
+                                <span>32 m2 (344 sq ft.)</span>
+                            </div>
+                            <div class="detail-item">
+                                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <circle cx="9" cy="6" r="2" stroke="currentColor" stroke-width="1" />
+                                    <path d="M5 14C5 11 7 10 9 10C11 10 13 11 13 14" stroke="currentColor"
+                                        stroke-width="1" />
+                                </svg>
+                                <span>2 adults</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Grand Deluxe Sea-View Room -->
+                <div class="room-listing-card">
+                    <div class="room-listing-image">
+                        <img src="inroom.jpg" alt="Grand Deluxe Sea-View Room">
+                        <div class="image-carousel-nav">
+                            <button class="carousel-prev-btn">‹</button>
+                            <span class="carousel-counter">1 / 8</span>
+                            <button class="carousel-next-btn">›</button>
+                        </div>
+                    </div>
+                    <div class="room-listing-content">
+                        <h3 class="room-listing-title">
+                            GRAND DELUXE SEA-VIEW ROOM
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                <path d="M6 4L10 8L6 12" stroke="currentColor" stroke-width="1.5" />
+                            </svg>
+                        </h3>
+                        <div class="room-listing-details">
+                            <div class="detail-item">
+                                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <rect x="2" y="6" width="14" height="8" stroke="currentColor" stroke-width="1" />
+                                    <path d="M2 8H16" stroke="currentColor" stroke-width="1" />
+                                </svg>
+                                <span>One king bed or two queen beds. One rollaway and one crib on request</span>
+                            </div>
+                            <div class="detail-item">
+                                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <rect x="3" y="3" width="12" height="12" stroke="currentColor" stroke-width="1" />
+                                    <path d="M3 9H15M9 3V15" stroke="currentColor" stroke-width="1" />
+                                </svg>
+                                <span>52 m2 (560 sq ft.)</span>
+                            </div>
+                            <div class="detail-item">
+                                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <circle cx="9" cy="6" r="2" stroke="currentColor" stroke-width="1" />
+                                    <path d="M5 14C5 11 7 10 9 10C11 10 13 11 13 14" stroke="currentColor"
+                                        stroke-width="1" />
+                                </svg>
+                                <span>3 adults, or 2 adults and 1 child</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Corner Room -->
+                <div class="room-listing-card">
+                    <div class="room-listing-image">
+                        <img src="opus.jpg" alt="Corner Room">
+                        <div class="image-carousel-nav">
+                            <button class="carousel-prev-btn">‹</button>
+                            <span class="carousel-counter">1 / 7</span>
+                            <button class="carousel-next-btn">›</button>
+                        </div>
+                    </div>
+                    <div class="room-listing-content">
+                        <h3 class="room-listing-title">
+                            CORNER ROOM
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                <path d="M6 4L10 8L6 12" stroke="currentColor" stroke-width="1.5" />
+                            </svg>
+                        </h3>
+                        <div class="room-listing-details">
+                            <div class="detail-item">
+                                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <rect x="2" y="6" width="14" height="8" stroke="currentColor" stroke-width="1" />
+                                    <path d="M2 8H16" stroke="currentColor" stroke-width="1" />
+                                </svg>
+                                <span>One king bed with panoramic corner windows</span>
+                            </div>
+                            <div class="detail-item">
+                                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <rect x="3" y="3" width="12" height="12" stroke="currentColor" stroke-width="1" />
+                                    <path d="M3 9H15M9 3V15" stroke="currentColor" stroke-width="1" />
+                                </svg>
+                                <span>51 m2 (549 sq ft.)</span>
+                            </div>
+                            <div class="detail-item">
+                                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <circle cx="9" cy="6" r="2" stroke="currentColor" stroke-width="1" />
+                                    <path d="M5 14C5 11 7 10 9 10C11 10 13 11 13 14" stroke="currentColor"
+                                        stroke-width="1" />
+                                </svg>
+                                <span>2 adults, or 1 adult and 1 child</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Family Room -->
+                <div class="room-listing-card">
+                    <div class="room-listing-image">
+                        <img src="takeaway.jpg" alt="Family Room">
+                        <div class="image-carousel-nav">
+                            <button class="carousel-prev-btn">‹</button>
+                            <span class="carousel-counter">1 / 4</span>
+                            <button class="carousel-next-btn">›</button>
+                        </div>
+                    </div>
+                    <div class="room-listing-content">
+                        <h3 class="room-listing-title">
+                            FAMILY ROOM
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                <path d="M6 4L10 8L6 12" stroke="currentColor" stroke-width="1.5" />
+                            </svg>
+                        </h3>
+                        <div class="room-listing-details">
+                            <div class="detail-item">
+                                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <rect x="2" y="6" width="14" height="8" stroke="currentColor" stroke-width="1" />
+                                    <path d="M2 8H16" stroke="currentColor" stroke-width="1" />
+                                </svg>
+                                <span>One king bed and one sofa bed. Two rollaways and one crib on request</span>
+                            </div>
+                            <div class="detail-item">
+                                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <rect x="3" y="3" width="12" height="12" stroke="currentColor" stroke-width="1" />
+                                    <path d="M3 9H15M9 3V15" stroke="currentColor" stroke-width="1" />
+                                </svg>
+                                <span>62 m2 (667 sq ft.)</span>
+                            </div>
+                            <div class="detail-item">
+                                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <circle cx="9" cy="6" r="2" stroke="currentColor" stroke-width="1" />
+                                    <path d="M5 14C5 11 7 10 9 10C11 10 13 11 13 14" stroke="currentColor"
+                                        stroke-width="1" />
+                                </svg>
+                                <span>4 adults, or 2 adults and 3 children</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Accessible Room -->
+                <div class="room-listing-card">
+                    <div class="room-listing-image">
+                        <img src="inroom.jpg" alt="Accessible Room">
+                        <div class="image-carousel-nav">
+                            <button class="carousel-prev-btn">‹</button>
+                            <span class="carousel-counter">1 / 5</span>
+                            <button class="carousel-next-btn">›</button>
+                        </div>
+                    </div>
+                    <div class="room-listing-content">
+                        <h3 class="room-listing-title">
+                            ACCESSIBLE ROOM
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                <path d="M6 4L10 8L6 12" stroke="currentColor" stroke-width="1.5" />
+                            </svg>
+                        </h3>
+                        <div class="room-listing-details">
+                            <div class="detail-item">
+                                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <rect x="2" y="6" width="14" height="8" stroke="currentColor" stroke-width="1" />
+                                    <path d="M2 8H16" stroke="currentColor" stroke-width="1" />
+                                </svg>
+                                <span>One king bed with accessible features</span>
+                            </div>
+                            <div class="detail-item">
+                                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <rect x="3" y="3" width="12" height="12" stroke="currentColor" stroke-width="1" />
+                                    <path d="M3 9H15M9 3V15" stroke="currentColor" stroke-width="1" />
+                                </svg>
+                                <span>44 m2 (474 sq ft.)</span>
+                            </div>
+                            <div class="detail-item">
+                                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <circle cx="9" cy="6" r="2" stroke="currentColor" stroke-width="1" />
+                                    <path d="M5 14C5 11 7 10 9 10C11 10 13 11 13 14" stroke="currentColor"
+                                        stroke-width="1" />
+                                </svg>
+                                <span>2 adults, or 1 adult and 1 child</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Suites Section -->
+    <section class="rooms-section" data-category="suites">
+        <div class="rooms-container">
+            <h2 class="section-heading">SUITES (5)</h2>
+            <p class="section-description">All of our suites offer elegant one-bedroom layouts – with select suites
+                expandable to two or three bedrooms. To enhance your stay, all suites include a complimentary breakfast
+                for two each morning.</p>
+
+            <div class="rooms-grid">
+                <!-- Executive Suite -->
+                <div class="room-listing-card">
+                    <div class="room-listing-image">
+                        <img src="opus.jpg" alt="Executive Suite">
+                        <div class="image-carousel-nav">
+                            <button class="carousel-prev-btn">‹</button>
+                            <span class="carousel-counter">1 / 7</span>
+                            <button class="carousel-next-btn">›</button>
+                        </div>
+                    </div>
+                    <div class="room-listing-content">
+                        <h3 class="room-listing-title">
+                            EXECUTIVE SUITE
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                <path d="M6 4L10 8L6 12" stroke="currentColor" stroke-width="1.5" />
+                            </svg>
+                        </h3>
+                        <div class="room-listing-details">
+                            <div class="detail-item">
+                                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <rect x="2" y="6" width="14" height="8" stroke="currentColor" stroke-width="1" />
+                                    <path d="M2 8H16" stroke="currentColor" stroke-width="1" />
+                                </svg>
+                                <span>One king bed, One rollaway bed and one crib on request</span>
+                            </div>
+                            <div class="detail-item">
+                                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <rect x="3" y="3" width="12" height="12" stroke="currentColor" stroke-width="1" />
+                                    <path d="M3 9H15M9 3V15" stroke="currentColor" stroke-width="1" />
+                                </svg>
+                                <span>88 m2 (947 sq ft.)</span>
+                            </div>
+                            <div class="detail-item">
+                                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <circle cx="9" cy="6" r="2" stroke="currentColor" stroke-width="1" />
+                                    <path d="M5 14C5 11 7 10 9 10C11 10 13 11 13 14" stroke="currentColor"
+                                        stroke-width="1" />
+                                </svg>
+                                <span>3 adults, or 2 adults and and 1 child, or 1 adult and 2 children</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Junior Suite -->
+                <div class="room-listing-card">
+                    <div class="room-listing-image">
+                        <img src="sanqi.jpg" alt="Junior Suite">
+                        <div class="image-carousel-nav">
+                            <button class="carousel-prev-btn">‹</button>
+                            <span class="carousel-counter">1 / 6</span>
+                            <button class="carousel-next-btn">›</button>
+                        </div>
+                    </div>
+                    <div class="room-listing-content">
+                        <h3 class="room-listing-title">
+                            JUNIOR SUITE
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                <path d="M6 4L10 8L6 12" stroke="currentColor" stroke-width="1.5" />
+                            </svg>
+                        </h3>
+                        <div class="room-listing-details">
+                            <div class="detail-item">
+                                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <rect x="2" y="6" width="14" height="8" stroke="currentColor" stroke-width="1" />
+                                    <path d="M2 8H16" stroke="currentColor" stroke-width="1" />
+                                </svg>
+                                <span>One king bed with separate living area</span>
+                            </div>
+                            <div class="detail-item">
+                                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <rect x="3" y="3" width="12" height="12" stroke="currentColor" stroke-width="1" />
+                                    <path d="M3 9H15M9 3V15" stroke="currentColor" stroke-width="1" />
+                                </svg>
+                                <span>68 m2 (732 sq ft.)</span>
+                            </div>
+                            <div class="detail-item">
+                                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <circle cx="9" cy="6" r="2" stroke="currentColor" stroke-width="1" />
+                                    <path d="M5 14C5 11 7 10 9 10C11 10 13 11 13 14" stroke="currentColor"
+                                        stroke-width="1" />
+                                </svg>
+                                <span>2 adults, or 1 adult and 2 children</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Premier Suite -->
+                <div class="room-listing-card">
+                    <div class="room-listing-image">
+                        <img src="opus.jpg" alt="Premier Suite">
+                        <div class="image-carousel-nav">
+                            <button class="carousel-prev-btn">‹</button>
+                            <span class="carousel-counter">1 / 8</span>
+                            <button class="carousel-next-btn">›</button>
+                        </div>
+                    </div>
+                    <div class="room-listing-content">
+                        <h3 class="room-listing-title">
+                            PREMIER SUITE
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                <path d="M6 4L10 8L6 12" stroke="currentColor" stroke-width="1.5" />
+                            </svg>
+                        </h3>
+                        <div class="room-listing-details">
+                            <div class="detail-item">
+                                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <rect x="2" y="6" width="14" height="8" stroke="currentColor" stroke-width="1" />
+                                    <path d="M2 8H16" stroke="currentColor" stroke-width="1" />
+                                </svg>
+                                <span>One king bed, separate living room with sofa bed</span>
+                            </div>
+                            <div class="detail-item">
+                                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <rect x="3" y="3" width="12" height="12" stroke="currentColor" stroke-width="1" />
+                                    <path d="M3 9H15M9 3V15" stroke="currentColor" stroke-width="1" />
+                                </svg>
+                                <span>95 m2 (1,023 sq ft.)</span>
+                            </div>
+                            <div class="detail-item">
+                                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <circle cx="9" cy="6" r="2" stroke="currentColor" stroke-width="1" />
+                                    <path d="M5 14C5 11 7 10 9 10C11 10 13 11 13 14" stroke="currentColor"
+                                        stroke-width="1" />
+                                </svg>
+                                <span>4 adults, or 2 adults and 2 children</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Luxury Suite -->
+                <div class="room-listing-card">
+                    <div class="room-listing-image">
+                        <img src="takeaway.jpg" alt="Luxury Suite">
+                        <div class="image-carousel-nav">
+                            <button class="carousel-prev-btn">‹</button>
+                            <span class="carousel-counter">1 / 9</span>
+                            <button class="carousel-next-btn">›</button>
+                        </div>
+                    </div>
+                    <div class="room-listing-content">
+                        <h3 class="room-listing-title">
+                            LUXURY SUITE
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                <path d="M6 4L10 8L6 12" stroke="currentColor" stroke-width="1.5" />
+                            </svg>
+                        </h3>
+                        <div class="room-listing-details">
+                            <div class="detail-item">
+                                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <rect x="2" y="6" width="14" height="8" stroke="currentColor" stroke-width="1" />
+                                    <path d="M2 8H16" stroke="currentColor" stroke-width="1" />
+                                </svg>
+                                <span>One king bed, separate dining area and living room</span>
+                            </div>
+                            <div class="detail-item">
+                                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <rect x="3" y="3" width="12" height="12" stroke="currentColor" stroke-width="1" />
+                                    <path d="M3 9H15M9 3V15" stroke="currentColor" stroke-width="1" />
+                                </svg>
+                                <span>112 m2 (1,206 sq ft.)</span>
+                            </div>
+                            <div class="detail-item">
+                                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <circle cx="9" cy="6" r="2" stroke="currentColor" stroke-width="1" />
+                                    <path d="M5 14C5 11 7 10 9 10C11 10 13 11 13 14" stroke="currentColor"
+                                        stroke-width="1" />
+                                </svg>
+                                <span>4 adults, or 2 adults and 3 children</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Panoramic Suite -->
+                <div class="room-listing-card">
+                    <div class="room-listing-image">
+                        <img src="inroom.jpg" alt="Panoramic Suite">
+                        <div class="image-carousel-nav">
+                            <button class="carousel-prev-btn">‹</button>
+                            <span class="carousel-counter">1 / 10</span>
+                            <button class="carousel-next-btn">›</button>
+                        </div>
+                    </div>
+                    <div class="room-listing-content">
+                        <h3 class="room-listing-title">
+                            PANORAMIC SUITE
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                <path d="M6 4L10 8L6 12" stroke="currentColor" stroke-width="1.5" />
+                            </svg>
+                        </h3>
+                        <div class="room-listing-details">
+                            <div class="detail-item">
+                                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <rect x="2" y="6" width="14" height="8" stroke="currentColor" stroke-width="1" />
+                                    <path d="M2 8H16" stroke="currentColor" stroke-width="1" />
+                                </svg>
+                                <span>One king bed with floor-to-ceiling windows offering 180° sea views</span>
+                            </div>
+                            <div class="detail-item">
+                                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <rect x="3" y="3" width="12" height="12" stroke="currentColor" stroke-width="1" />
+                                    <path d="M3 9H15M9 3V15" stroke="currentColor" stroke-width="1" />
+                                </svg>
+                                <span>105 m2 (1,130 sq ft.)</span>
+                            </div>
+                            <div class="detail-item">
+                                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <circle cx="9" cy="6" r="2" stroke="currentColor" stroke-width="1" />
+                                    <path d="M5 14C5 11 7 10 9 10C11 10 13 11 13 14" stroke="currentColor"
+                                        stroke-width="1" />
+                                </svg>
+                                <span>3 adults, or 2 adults and 2 children</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Specialty Suites Section -->
+    <section class="rooms-section" data-category="specialty">
+        <div class="rooms-container">
+            <h2 class="section-heading">SPECIALTY SUITES (4)</h2>
+            <p class="section-description">Our specialty suites offer unparalleled luxury and space, featuring premium
+                amenities, private terraces, and exclusive services. Perfect for extended stays or special occasions.
+            </p>
+
+            <div class="rooms-grid">
+                <!-- Presidential Suite -->
+                <div class="room-listing-card">
+                    <div class="room-listing-image">
+                        <img src="opus.jpg" alt="Presidential Suite">
+                        <div class="image-carousel-nav">
+                            <button class="carousel-prev-btn">‹</button>
+                            <span class="carousel-counter">1 / 12</span>
+                            <button class="carousel-next-btn">›</button>
+                        </div>
+                    </div>
+                    <div class="room-listing-content">
+                        <h3 class="room-listing-title">
+                            PRESIDENTIAL SUITE
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                <path d="M6 4L10 8L6 12" stroke="currentColor" stroke-width="1.5" />
+                            </svg>
+                        </h3>
+                        <div class="room-listing-details">
+                            <div class="detail-item">
+                                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <rect x="2" y="6" width="14" height="8" stroke="currentColor" stroke-width="1" />
+                                    <path d="M2 8H16" stroke="currentColor" stroke-width="1" />
+                                </svg>
+                                <span>One king bed, two bedrooms with en-suite bathrooms, private terrace</span>
+                            </div>
+                            <div class="detail-item">
+                                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <rect x="3" y="3" width="12" height="12" stroke="currentColor" stroke-width="1" />
+                                    <path d="M3 9H15M9 3V15" stroke="currentColor" stroke-width="1" />
+                                </svg>
+                                <span>280 m2 (3,014 sq ft.)</span>
+                            </div>
+                            <div class="detail-item">
+                                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <circle cx="9" cy="6" r="2" stroke="currentColor" stroke-width="1" />
+                                    <path d="M5 14C5 11 7 10 9 10C11 10 13 11 13 14" stroke="currentColor"
+                                        stroke-width="1" />
+                                </svg>
+                                <span>6 adults, or 4 adults and 4 children</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Royal Suite -->
+                <div class="room-listing-card">
+                    <div class="room-listing-image">
+                        <img src="takeaway.jpg" alt="Royal Suite">
+                        <div class="image-carousel-nav">
+                            <button class="carousel-prev-btn">‹</button>
+                            <span class="carousel-counter">1 / 15</span>
+                            <button class="carousel-next-btn">›</button>
+                        </div>
+                    </div>
+                    <div class="room-listing-content">
+                        <h3 class="room-listing-title">
+                            ROYAL SUITE
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                <path d="M6 4L10 8L6 12" stroke="currentColor" stroke-width="1.5" />
+                            </svg>
+                        </h3>
+                        <div class="room-listing-details">
+                            <div class="detail-item">
+                                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <rect x="2" y="6" width="14" height="8" stroke="currentColor" stroke-width="1" />
+                                    <path d="M2 8H16" stroke="currentColor" stroke-width="1" />
+                                </svg>
+                                <span>One king bed, butler service, private dining room, study</span>
+                            </div>
+                            <div class="detail-item">
+                                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <rect x="3" y="3" width="12" height="12" stroke="currentColor" stroke-width="1" />
+                                    <path d="M3 9H15M9 3V15" stroke="currentColor" stroke-width="1" />
+                                </svg>
+                                <span>195 m2 (2,099 sq ft.)</span>
+                            </div>
+                            <div class="detail-item">
+                                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <circle cx="9" cy="6" r="2" stroke="currentColor" stroke-width="1" />
+                                    <path d="M5 14C5 11 7 10 9 10C11 10 13 11 13 14" stroke="currentColor"
+                                        stroke-width="1" />
+                                </svg>
+                                <span>4 adults, or 2 adults and 3 children</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Penthouse Suite -->
+                <div class="room-listing-card">
+                    <div class="room-listing-image">
+                        <img src="inroom.jpg" alt="Penthouse Suite">
+                        <div class="image-carousel-nav">
+                            <button class="carousel-prev-btn">‹</button>
+                            <span class="carousel-counter">1 / 18</span>
+                            <button class="carousel-next-btn">›</button>
+                        </div>
+                    </div>
+                    <div class="room-listing-content">
+                        <h3 class="room-listing-title">
+                            PENTHOUSE SUITE
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                <path d="M6 4L10 8L6 12" stroke="currentColor" stroke-width="1.5" />
+                            </svg>
+                        </h3>
+                        <div class="room-listing-details">
+                            <div class="detail-item">
+                                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <rect x="2" y="6" width="14" height="8" stroke="currentColor" stroke-width="1" />
+                                    <path d="M2 8H16" stroke="currentColor" stroke-width="1" />
+                                </svg>
+                                <span>Two bedrooms with king beds, rooftop terrace with plunge pool</span>
+                            </div>
+                            <div class="detail-item">
+                                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <rect x="3" y="3" width="12" height="12" stroke="currentColor" stroke-width="1" />
+                                    <path d="M3 9H15M9 3V15" stroke="currentColor" stroke-width="1" />
+                                </svg>
+                                <span>350 m2 (3,767 sq ft.)</span>
+                            </div>
+                            <div class="detail-item">
+                                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <circle cx="9" cy="6" r="2" stroke="currentColor" stroke-width="1" />
+                                    <path d="M5 14C5 11 7 10 9 10C11 10 13 11 13 14" stroke="currentColor"
+                                        stroke-width="1" />
+                                </svg>
+                                <span>8 adults, or 4 adults and 4 children</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Ambassador Suite -->
+                <div class="room-listing-card">
+                    <div class="room-listing-image">
+                        <img src="sanqi.jpg" alt="Ambassador Suite">
+                        <div class="image-carousel-nav">
+                            <button class="carousel-prev-btn">‹</button>
+                            <span class="carousel-counter">1 / 11</span>
+                            <button class="carousel-next-btn">›</button>
+                        </div>
+                    </div>
+                    <div class="room-listing-content">
+                        <h3 class="room-listing-title">
+                            AMBASSADOR SUITE
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                <path d="M6 4L10 8L6 12" stroke="currentColor" stroke-width="1.5" />
+                            </svg>
+                        </h3>
+                        <div class="room-listing-details">
+                            <div class="detail-item">
+                                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <rect x="2" y="6" width="14" height="8" stroke="currentColor" stroke-width="1" />
+                                    <path d="M2 8H16" stroke="currentColor" stroke-width="1" />
+                                </svg>
+                                <span>One king bed, conference room, private kitchen and bar</span>
+                            </div>
+                            <div class="detail-item">
+                                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <rect x="3" y="3" width="12" height="12" stroke="currentColor" stroke-width="1" />
+                                    <path d="M3 9H15M9 3V15" stroke="currentColor" stroke-width="1" />
+                                </svg>
+                                <span>165 m2 (1,776 sq ft.)</span>
+                            </div>
+                            <div class="detail-item">
+                                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <circle cx="9" cy="6" r="2" stroke="currentColor" stroke-width="1" />
+                                    <path d="M5 14C5 11 7 10 9 10C11 10 13 11 13 14" stroke="currentColor"
+                                        stroke-width="1" />
+                                </svg>
+                                <span>4 adults, or 2 adults and 3 children</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-logo">
+                <svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M30 3L3 17V43L30 57L57 43V17L30 3Z" stroke="white" stroke-width="0.5" fill="none" />
+                    <path d="M30 17L17 24V36L30 43L43 36V24L30 17Z" stroke="white" stroke-width="0.5" fill="none" />
+                </svg>
+                <h2>FOUR SEASONS</h2>
+            </div>
+
+            <div class="footer-links">
+                <div class="footer-column">
+                    <h3>About</h3>
+                    <ul>
+                        <li><a href="#about">ABOUT US</a></li>
+                        <li><a href="#good">FOUR SEASONS FOR GOOD</a></li>
+                        <li><a href="#safety">HEALTH AND SAFETY</a></li>
+                        <li><a href="#careers">CAREERS</a></li>
+                        <li><a href="#contact">CONTACT US</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Reservations</h3>
+                    <ul>
+                        <li><a href="#invoice">REQUEST AN INVOICE</a></li>
+                        <li><a href="#find">FIND A RESERVATION</a></li>
+                        <li><a href="#email">EMAIL PREFERENCES</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h3>News</h3>
+                    <ul>
+                        <li><a href="#press">PRESS ROOM</a></li>
+                        <li><a href="#openings">NEW OPENINGS</a></li>
+                        <li><a href="#magazine">MAGAZINE</a></li>
+                        <li><a href="#newsletter">NEWSLETTER</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h3>More</h3>
+                    <ul>
+                        <li><a href="#jet">PRIVATE JET</a></li>
+                        <li><a href="#yachts">YACHTS</a></li>
+                        <li><a href="#residences">RESIDENCES</a></li>
+                        <li><a href="#villas">VILLA & RESIDENCE RENTALS</a></li>
+                        <li><a href="#gifts">GIFT CARDS</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-social">
+                <a href="https://facebook.com" target="_blank" aria-label="Facebook">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" stroke="white"
+                            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                </a>
+                <a href="https://instagram.com" target="_blank" aria-label="Instagram">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5" stroke="white" stroke-width="1.5" />
+                        <circle cx="12" cy="12" r="4" stroke="white" stroke-width="1.5" />
+                        <circle cx="17.5" cy="6.5" r="1" fill="white" />
+                    </svg>
+                </a>
+                <a href="https://youtube.com" target="_blank" aria-label="YouTube">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <path
+                            d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"
+                            stroke="white" stroke-width="1.5" />
+                        <polygon points="9.75,15.02 15.5,11.75 9.75,8.48" fill="white" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
