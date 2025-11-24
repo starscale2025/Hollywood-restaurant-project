@@ -1,0 +1,1030 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Four Seasons Hotel Mumbai - AER Rooftop Bar</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            color: #fff;
+            background: #000;
+        }
+
+        /* Header */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            background: rgba(0, 0, 0, 0.95);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .header-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 40px;
+            height: 50px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 11px;
+            letter-spacing: 1px;
+        }
+
+        .header-top-left,
+        .header-top-right {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .header-top a {
+            color: #fff;
+            text-decoration: none;
+            text-transform: uppercase;
+            transition: opacity 0.3s;
+        }
+
+        .header-top a:hover {
+            opacity: 0.7;
+        }
+
+        .header-main {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 40px;
+        }
+
+        .logo-section {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .logo-icon {
+            width: 40px;
+            height: 50px;
+            border: 2px solid #fff;
+            position: relative;
+        }
+
+        .logo-icon::before,
+        .logo-icon::after {
+            content: '';
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80%;
+            height: 1px;
+            background: #fff;
+        }
+
+        .logo-icon::before {
+            top: 30%;
+        }
+
+        .logo-icon::after {
+            bottom: 30%;
+        }
+
+        .hotel-name {
+            font-size: 14px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            font-weight: 300;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 35px;
+            align-items: center;
+        }
+
+        nav ul li a {
+            color: #fff;
+            text-decoration: none;
+            font-size: 12px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            font-weight: 500;
+            transition: opacity 0.3s;
+        }
+
+        nav ul li a:hover {
+            opacity: 0.7;
+        }
+
+        .header-actions {
+            display: flex;
+            align-items: center;
+            gap: 25px;
+        }
+
+        .cart-icon {
+            width: 24px;
+            height: 24px;
+            border: 2px solid #fff;
+            border-radius: 4px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 11px;
+            cursor: pointer;
+        }
+
+        .check-rates-btn {
+            background: #fff;
+            color: #000;
+            border: none;
+            padding: 12px 30px;
+            font-size: 11px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .check-rates-btn:hover {
+            background: #f0f0f0;
+        }
+
+        /* Hero Section */
+        .hero {
+            margin-top: 130px;
+            height: 80vh;
+            background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.4)), 
+                        url('https://images.unsplash.com/photo-1514933651103-005eec06c04b?w=1600') center/cover;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+        }
+
+        .dining-label {
+            font-family: 'Georgia', serif;
+            font-style: italic;
+            font-size: 18px;
+            margin-bottom: 20px;
+            opacity: 0.9;
+        }
+
+        .hero-title {
+            font-size: 120px;
+            font-weight: 300;
+            letter-spacing: 15px;
+            margin-bottom: 50px;
+        }
+
+        .hero-nav {
+            display: flex;
+            gap: 40px;
+        }
+
+        .hero-nav a {
+            color: #fff;
+            text-decoration: none;
+            font-size: 13px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            padding-bottom: 5px;
+            border-bottom: 2px solid transparent;
+            transition: border-color 0.3s;
+        }
+
+        .hero-nav a:hover {
+            border-bottom-color: #fff;
+        }
+
+        /* Reservation Section */
+        .reservation-section {
+            background: #000;
+            padding: 100px 40px;
+        }
+
+        .reservation-box {
+            max-width: 900px;
+            margin: 0 auto;
+            background: #fff;
+            color: #000;
+            padding: 60px;
+            text-align: center;
+        }
+
+        .reservation-box h2 {
+            font-size: 32px;
+            letter-spacing: 5px;
+            text-transform: uppercase;
+            font-weight: 300;
+            margin-bottom: 40px;
+        }
+
+        .reservation-form {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr auto;
+            gap: 20px;
+            align-items: end;
+        }
+
+        .form-group {
+            text-align: left;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 11px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+
+        .form-group select,
+        .form-group input {
+            width: 100%;
+            padding: 12px;
+            border: none;
+            border-bottom: 2px solid #000;
+            background: transparent;
+            font-size: 16px;
+            outline: none;
+        }
+
+        .find-table-btn {
+            background: #000;
+            color: #fff;
+            border: none;
+            padding: 15px 40px;
+            font-size: 11px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            font-weight: 700;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        .find-table-btn:hover {
+            background: #333;
+        }
+
+        .restaurant-description {
+            max-width: 800px;
+            margin: 60px auto 0;
+            font-family: 'Georgia', serif;
+            font-size: 18px;
+            line-height: 1.8;
+            text-align: center;
+        }
+
+        /* Hours Section */
+        .hours-section {
+            background: #000;
+            padding: 80px 40px;
+        }
+
+        .hours-section h2 {
+            text-align: center;
+            font-size: 36px;
+            letter-spacing: 8px;
+            text-transform: uppercase;
+            font-weight: 300;
+            margin-bottom: 60px;
+        }
+
+        .hours-list {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .hours-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 30px 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .hours-item:last-child {
+            border-bottom: none;
+        }
+
+        .hours-day {
+            font-size: 13px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            font-weight: 600;
+        }
+
+        .hours-time {
+            font-size: 13px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .please-note {
+            max-width: 900px;
+            margin: 60px auto 0;
+            display: grid;
+            grid-template-columns: auto 1fr;
+            gap: 40px;
+            align-items: start;
+        }
+
+        .please-note-label {
+            font-size: 13px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            font-weight: 600;
+        }
+
+        .please-note-text {
+            font-size: 12px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            line-height: 1.8;
+            text-align: right;
+        }
+
+        /* Menus Section */
+        .menus-section {
+            background: #f5f5f5;
+            color: #000;
+            padding: 100px 40px;
+        }
+
+        .menus-section h2 {
+            text-align: center;
+            font-size: 36px;
+            letter-spacing: 8px;
+            text-transform: uppercase;
+            font-weight: 300;
+            margin-bottom: 20px;
+        }
+
+        .section-divider {
+            width: 60px;
+            height: 2px;
+            background: #000;
+            margin: 0 auto 80px;
+        }
+
+        .menus-grid {
+            max-width: 1000px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+        }
+
+        .menu-item {
+            border-bottom: 2px solid #000;
+            padding-bottom: 20px;
+        }
+
+        .menu-item h3 {
+            font-size: 16px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            font-weight: 600;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .menu-item h3::after {
+            content: '→';
+            font-size: 24px;
+        }
+
+        /* Reservation CTA */
+        .reservation-cta {
+            background: #000;
+            padding: 60px 40px;
+        }
+
+        .reservation-cta-content {
+            max-width: 1000px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .reservation-cta-text {
+            font-family: 'Georgia', serif;
+            font-style: italic;
+            font-size: 20px;
+        }
+
+        .reservation-cta-actions {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+        }
+
+        .phone-number {
+            font-size: 18px;
+            letter-spacing: 2px;
+            color: #fff;
+            text-decoration: none;
+        }
+
+        .reserve-btn {
+            background: #fff;
+            color: #000;
+            border: none;
+            padding: 15px 40px;
+            font-size: 11px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            font-weight: 700;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        .reserve-btn:hover {
+            background: #f0f0f0;
+        }
+
+        /* Events Section */
+        .events-section {
+            background: #f5f5f5;
+            color: #000;
+            padding: 100px 40px;
+        }
+
+        .events-section h2 {
+            text-align: center;
+            font-size: 36px;
+            letter-spacing: 8px;
+            text-transform: uppercase;
+            font-weight: 300;
+            margin-bottom: 80px;
+        }
+
+        .event-card {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: #000;
+            color: #fff;
+            padding: 80px 60px;
+            text-align: center;
+        }
+
+        .event-time {
+            font-size: 12px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 40px;
+        }
+
+        .event-title {
+            font-size: 28px;
+            letter-spacing: 6px;
+            text-transform: uppercase;
+            font-weight: 300;
+            margin-bottom: 20px;
+        }
+
+        .event-divider {
+            width: 60px;
+            height: 2px;
+            background: #fff;
+            margin: 0 auto 40px;
+        }
+
+        .event-description {
+            font-family: 'Georgia', serif;
+            font-size: 18px;
+            line-height: 1.8;
+            max-width: 700px;
+            margin: 0 auto 40px;
+        }
+
+        .reserve-now-btn {
+            background: transparent;
+            color: #fff;
+            border: 2px solid #fff;
+            padding: 15px 40px;
+            font-size: 11px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .reserve-now-btn:hover {
+            background: #fff;
+            color: #000;
+        }
+
+        /* Dining Options */
+        .dining-options {
+            background: #fff;
+            color: #000;
+            padding: 100px 40px;
+        }
+
+        .dining-options h2 {
+            text-align: center;
+            font-size: 32px;
+            letter-spacing: 6px;
+            text-transform: uppercase;
+            font-weight: 300;
+            margin-bottom: 80px;
+        }
+
+        .dining-grid {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 40px;
+        }
+
+        .dining-card {
+            text-align: center;
+        }
+
+        .dining-image {
+            width: 100%;
+            height: 200px;
+            background: #ddd;
+            margin-bottom: 30px;
+        }
+
+        .dining-card h3 {
+            font-size: 20px;
+            letter-spacing: 2px;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        .dining-card-divider {
+            width: 40px;
+            height: 2px;
+            background: #000;
+            margin: 15px auto 20px;
+        }
+
+        .dining-card p {
+            font-size: 14px;
+            line-height: 1.7;
+            margin-bottom: 25px;
+            color: #555;
+        }
+
+        .details-link {
+            font-size: 12px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            font-weight: 600;
+            color: #000;
+            text-decoration: none;
+            border-bottom: 2px solid #000;
+            padding-bottom: 5px;
+            transition: opacity 0.3s;
+        }
+
+        .details-link:hover {
+            opacity: 0.7;
+        }
+
+        /* Footer */
+        footer {
+            background: #000;
+            padding: 80px 40px 40px;
+        }
+
+        .footer-logo {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .footer-logo-icon {
+            width: 50px;
+            height: 60px;
+            border: 2px solid #fff;
+            margin: 0 auto 20px;
+            position: relative;
+        }
+
+        .footer-logo-icon::before,
+        .footer-logo-icon::after {
+            content: '';
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 70%;
+            height: 1px;
+            background: #fff;
+        }
+
+        .footer-logo-icon::before {
+            top: 35%;
+        }
+
+        .footer-logo-icon::after {
+            bottom: 35%;
+        }
+
+        .footer-logo-text {
+            font-size: 16px;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto 60px;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 60px;
+        }
+
+        .footer-column h4 {
+            font-family: 'Georgia', serif;
+            font-style: italic;
+            font-size: 20px;
+            font-weight: 400;
+            margin-bottom: 25px;
+        }
+
+        .footer-column ul {
+            list-style: none;
+        }
+
+        .footer-column li {
+            margin-bottom: 15px;
+        }
+
+        .footer-column a {
+            color: #fff;
+            text-decoration: none;
+            font-size: 12px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            transition: opacity 0.3s;
+        }
+
+        .footer-column a:hover {
+            opacity: 0.7;
+        }
+
+        .footer-social {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-bottom: 50px;
+        }
+
+        .social-icon {
+            width: 40px;
+            height: 40px;
+            border: 1px solid #fff;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            text-decoration: none;
+            transition: all 0.3s;
+        }
+
+        .social-icon:hover {
+            background: #fff;
+            color: #000;
+        }
+
+        .footer-legal {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.2);
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 20px;
+            font-size: 11px;
+            opacity: 0.7;
+        }
+
+        .footer-legal-links {
+            display: flex;
+            gap: 20px;
+        }
+
+        .footer-legal a {
+            color: #fff;
+            text-decoration: none;
+        }
+
+        /* More Menu Overlay */
+        .more-menu-overlay {
+            position: fixed;
+            top: 130px;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.95);
+            backdrop-filter: blur(20px);
+            display: none;
+            z-index: 999;
+        }
+
+        .more-menu-content {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 60px 40px;
+        }
+
+        .more-menu-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px 80px;
+        }
+
+        .more-menu-section h4 {
+            font-size: 13px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            font-weight: 600;
+            margin-bottom: 25px;
+        }
+
+        .more-menu-section ul {
+            list-style: none;
+        }
+
+        .more-menu-section li {
+            margin-bottom: 15px;
+        }
+
+        .more-menu-section a {
+            color: #fff;
+            text-decoration: none;
+            font-size: 13px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            transition: opacity 0.3s;
+        }
+
+        .more-menu-section a:hover {
+            opacity: 0.7;
+        }
+
+        /* Responsive */
+        @media (max-width: 1200px) {
+            .dining-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .header-top {
+                display: none;
+            }
+
+            nav ul {
+                display: none;
+            }
+
+            .hero-title {
+                font-size: 60px;
+                letter-spacing: 8px;
+            }
+
+            .reservation-form {
+                grid-template-columns: 1fr;
+            }
+
+            .menus-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-content {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .dining-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .reservation-cta-content {
+                flex-direction: column;
+                gap: 30px;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-top">
+            <div class="header-top-left">
+                <a href="#">ALL HOTELS AND RESORTS</a>
+            </div>
+            <div class="header-top-right">
+                <a href="#">SIGN IN</a>
+                <a href="#">INR ▼</a>
+            </div>
+        </div>
+        <div class="header-main">
+            <div class="logo-section">
+                <div class="logo-icon"></div>
+                <div class="hotel-name">FOUR SEASONS HOTEL MUMBAI</div>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#">HOTEL OVERVIEW</a></li>
+                    <li><a href="#">ACCOMMODATIONS</a></li>
+                    <li><a href="#">OFFERS</a></li>
+                    <li><a href="#">EXPERIENCES</a></li>
+                    <li><a href="#">DINING</a></li>
+                    <li><a href="#">PHOTOS & VIDEOS</a></li>
+                    <li><a href="#">MORE...</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <div class="cart-icon">🛒</div>
+                <button class="check-rates-btn">CHECK RATES</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <p class="dining-label">Dining</p>
+        <h1 class="hero-title">AER</h1>
+        <div class="hero-nav">
+            <a href="#hours">HOURS</a>
+            <a href="#menus">MENUS</a>
+            <a href="#events">EVENTS</a>
+        </div>
+    </section>
+
+    <!-- Reservation Section -->
+    <section class="reservation-section">
+        <div class="reservation-box">
+            <h2>MAKE A RESERVATION</h2>
+            <div class="reservation-form">
+                <div class="form-group">
+                    <label>PEOPLE</label>
+                    <select>
+                        <option>2</option>
+                        <option>1</option>
+                        <option>3</option>
+                        <option>4</option>
+                        <option>5+</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>TIME</label>
+                    <select>
+                        <option>7:00 PM</option>
+                        <option>6:00 PM</option>
+                        <option>8:00 PM</option>
+                        <option>9:00 PM</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>DATE</label>
+                    <input type="text" value="Nov 23, 2025">
+                </div>
+                <button class="find-table-btn">FIND A TABLE</button>
+            </div>
+        </div>
+        <p class="restaurant-description">
+            Mumbai's chic open-air rooftop bar offers innovative cocktails and premier wine selections, with a scenic view of the bay. Find yourself with a relaxed sundowner in the early evenings or come when the music's pace matches the level of service.
+        </p>
+    </section>
+
+    <!-- Hours Section -->
+    <section class="hours-section" id="hours">
+        <h2>HOURS</h2>
+        <div class="hours-list">
+            <div class="hours-item">
+                <div class="hours-day">DAILY</div>
+                <div class="hours-time">5:00 PM – 1:30 AM</div>
+            </div>
+            <div class="hours-item">
+                <div class="hours-day">SUNDAY BRUNCH</div>
+                <div class="hours-time">12:30 PM – 5:00 PM</div>
+            </div>
+        </div>
+        <div class="please-note">
+            <div class="please-note-label">PLEASE NOTE</div>
+            <div class="please-note-text">
+                AER IS OPEN TO GUESTS AGES 21 AND ABOVE. DRESS CODE IN EFFECT. GENTLEMEN ARE ASKED TO WEAR CLOSED-TOE SHOES AND LONG PANTS.
+            </div>
+        </div>
+    </section>
+
+    <!-- Menus Section -->
+    <section class="menus-section" id="menus">
+        <h2>MENUS</h2>
+        <div class="section-divider"></div>
+        <div class="menus-grid">
+            <div class="menu-item">
+                <h3>YACHT CLUB</h3>
+            </div>
+            <div class="menu-item">
+                <h3>GIMLET GARDEN</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservation CTA -->
+    <section class="reservation-cta">
+        <div class="reservation-cta-content">
+            <div class="reservation-cta-text">Make your reservation.</div>
+            <div class="reservation-cta-actions">
+                <a href="tel:912269828000" class="phone-number">91 (22) 6982 8000</a>
+                <button class="reserve-btn">RESERVE A TABLE</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Events Section -->
+    <section class="events-section" id="events">
+        <h2>EVENTS</h2>
+        <div class="event-card">
+            <div class="event-time">EVERY SUNDAY, 12:30 PM – 5:00 PM</div>
+            <h3 class="event-title">SUNDAY BRUNCH</h3>
+            <div class="event-divider"></div>
+            <p class="event-description">
+                Experience Sundays anew with our spirited brunch featuring indulgent cocktails and brunch favourites, complemented by DJ tunes or live performances and unrivalled rooftop views of the Arabian Sea.
+            </p>
+            <button class="reserve-now-btn">RESERVE NOW</button>
+        </div>
+    </section>
+
+    <!-- Dining Options -->
+    <section class="dining-options">
+        <h2>MORE DINING OPTIONS</h2>
+        <div class="dining-grid">
+            <div class="dining-card">
+                <div class="dining-image"></div>
+                <h3>San:Qi</h3>
+                <div class="dining-card-divider"></div>
+                <p>San:Qi is temporarily closed for renovations. From tandoor to woks, sushi bar to Thai cookery, our dramatic dining room takes you on a pan-Asian culinary tour, accompanied by an extensive wine list.</p>
+                <a href="#" class="details-link">DETAILS</a>
+            </div>
+            <div class="dining-card">
+                <div class="dining-image"></div>
+                <h3>Takeaway</h3>
+                <div class="dining-card-divider"></div>
+                <p>Enjoy a selection of house-made cakes and sweet treats crafted by our pastry team at Four Seasons Hotel Mumbai.</p>
+                <a href="#" class="details-link">DETAILS</a>
+            </div>
+            <div class="dining-card">
+                <div class="dining-image"></div>
+                <h3>In-Room Dining</h3>
+                <div class="dining-card-divider"></div>
+                <p>Ideal for time-zone–hopping travellers, impromptu meetings or for a quiet, private meal, our extensive menu lets you dine in style in the comfort of your private space.</p>
+                <a href="#" class="details-link">DETAILS</a>
+            </div>
+            <div class="dining-card">
+                <div class="dining-image"></div>
+                <h3>Opus</h3>
+                <div class="dining-card-divider"></div>
+                <p>Immerse yourself in a culinary experience that spans continents at Opus, our new art deco restaurant, offering a selection of coffees on tap, single estate teas, wines and cocktails.</p>
+                <a href="#" class="details-link">DETAILS</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-logo">
+            <div class="footer-logo-icon"></div>
+            <div class="footer-logo-text">FOUR SEASONS</div>
+        </div>
+        <div class="footer-content">
+            <div class="footer-column">
+                <h4>About</h4>
+                <ul>
+                    <li><a href="#">ABOUT US</a></li>
+                    <li><a href="#">FOUR SEASONS FOR GOOD</a></li>
+                    <li><a href="#">HEALTH AND SAFETY</a></li>
+                    <li><a href="#">CAREERS</a></li>
+                    <li><a href="#">CONTACT US</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Reservations</h4>
+                <ul>
+                    <li><a href="#">REQUEST AN INVOICE

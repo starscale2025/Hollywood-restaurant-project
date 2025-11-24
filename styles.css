@@ -1,0 +1,689 @@
+/* ========================================
+   RESET & ROOT VARIABLES
+   ======================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --color-black: #000000;
+    --color-white: #ffffff;
+    --color-cream: #f5f5f0;
+    --color-gray-light: #e5e5e5;
+    --color-gray-medium: #999999;
+    --color-gray-dark: #333333;
+    --font-primary: 'Montserrat', sans-serif;
+    --font-secondary: 'Cormorant Garamond', serif;
+    --transition: all 0.3s ease;
+}
+
+body {
+    font-family: var(--font-primary);
+    color: var(--color-white);
+    background-color: var(--color-black);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+/* ========================================
+   NAVIGATION
+   ======================================== */
+.main-nav {
+    background-color: var(--color-black);
+    padding: 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    max-width: 1800px;
+    margin: 0 auto;
+}
+
+.nav-left {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.logo svg {
+    width: 42px;
+    height: 42px;
+}
+
+.hotel-name h1 {
+    font-size: 0.875rem;
+    font-weight: 400;
+    letter-spacing: 2px;
+    color: var(--color-white);
+}
+
+.nav-center {
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+}
+
+.nav-center a {
+    color: var(--color-white);
+    text-decoration: none;
+    font-size: 0.75rem;
+    letter-spacing: 1.5px;
+    font-weight: 400;
+    transition: var(--transition);
+    padding: 0.5rem 0;
+    border-bottom: 2px solid transparent;
+}
+
+.nav-center a:hover,
+.nav-center a.active {
+    border-bottom-color: var(--color-white);
+}
+
+.nav-right {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    align-items: flex-end;
+}
+
+.top-links {
+    display: flex;
+    gap: 1.5rem;
+    align-items: center;
+}
+
+.top-links a {
+    color: var(--color-white);
+    text-decoration: none;
+    font-size: 0.625rem;
+    letter-spacing: 1px;
+    transition: var(--transition);
+}
+
+.top-links a:hover {
+    opacity: 0.7;
+}
+
+.signin {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.cart-check {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+.cart {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--color-white);
+    text-decoration: none;
+    font-size: 0.75rem;
+    letter-spacing: 1px;
+}
+
+.check-rates {
+    background-color: var(--color-white);
+    color: var(--color-black);
+    padding: 0.75rem 1.5rem;
+    text-decoration: none;
+    font-size: 0.75rem;
+    letter-spacing: 1.5px;
+    font-weight: 500;
+    transition: var(--transition);
+}
+
+.check-rates:hover {
+    background-color: var(--color-gray-light);
+}
+
+/* ========================================
+   HERO SECTION
+   ======================================== */
+.hero {
+    position: relative;
+    height: 70vh;
+    min-height: 500px;
+    overflow: hidden;
+}
+
+.hero img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to bottom, rgba(0,0,0,0.3) 0%, rgba(0,0,0,0.6) 100%);
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    padding: 4rem 2rem;
+}
+
+.hero-content {
+    text-align: center;
+}
+
+.category {
+    font-size: 0.875rem;
+    letter-spacing: 2px;
+    font-style: italic;
+    margin-bottom: 1rem;
+    opacity: 0.9;
+}
+
+.title {
+    font-family: var(--font-secondary);
+    font-size: 5rem;
+    font-weight: 300;
+    letter-spacing: 8px;
+    margin-bottom: 2rem;
+}
+
+.hero-nav {
+    display: flex;
+    gap: 2rem;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-nav a {
+    color: var(--color-white);
+    text-decoration: none;
+    font-size: 0.875rem;
+    letter-spacing: 2px;
+    font-weight: 400;
+    transition: var(--transition);
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid transparent;
+}
+
+.hero-nav a:hover {
+    border-bottom-color: var(--color-white);
+}
+
+.divider {
+    opacity: 0.5;
+}
+
+/* ========================================
+   RESERVATION SECTION
+   ======================================== */
+.reservation-section {
+    background-color: var(--color-black);
+    padding: 4rem 2rem;
+    display: flex;
+    justify-content: center;
+}
+
+.reservation-box {
+    background-color: var(--color-white);
+    color: var(--color-black);
+    padding: 3rem 4rem;
+    max-width: 600px;
+    width: 100%;
+}
+
+.reservation-box h3 {
+    text-align: center;
+    font-size: 1rem;
+    letter-spacing: 3px;
+    font-weight: 400;
+    margin-bottom: 2rem;
+}
+
+.reservation-form {
+    display: flex;
+    gap: 1rem;
+    align-items: flex-end;
+}
+
+.form-group {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    font-size: 0.625rem;
+    letter-spacing: 2px;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+}
+
+.form-group input,
+.form-group select {
+    padding: 0.75rem;
+    border: 1px solid var(--color-black);
+    background-color: var(--color-white);
+    font-family: var(--font-primary);
+    font-size: 0.875rem;
+    color: var(--color-black);
+}
+
+.btn-primary {
+    background-color: var(--color-black);
+    color: var(--color-white);
+    padding: 0.75rem 2rem;
+    border: none;
+    font-family: var(--font-primary);
+    font-size: 0.75rem;
+    letter-spacing: 2px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: var(--transition);
+    white-space: nowrap;
+}
+
+.btn-primary:hover {
+    background-color: var(--color-gray-dark);
+}
+
+/* ========================================
+   DESCRIPTION
+   ======================================== */
+.description {
+    background-color: var(--color-black);
+    padding: 4rem 2rem;
+    text-align: center;
+}
+
+.description p {
+    max-width: 800px;
+    margin: 0 auto;
+    font-size: 1.125rem;
+    line-height: 1.8;
+    font-weight: 300;
+    letter-spacing: 0.5px;
+}
+
+/* ========================================
+   HOURS SECTION
+   ======================================== */
+.hours-section {
+    background-color: var(--color-black);
+    padding: 4rem 2rem;
+}
+
+.hours-section h3 {
+    text-align: center;
+    font-size: 1rem;
+    letter-spacing: 3px;
+    font-weight: 400;
+    margin-bottom: 3rem;
+}
+
+.hours-list {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.hours-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 1.5rem 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.hours-item:last-child {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.day {
+    font-size: 0.875rem;
+    letter-spacing: 2px;
+    font-weight: 500;
+}
+
+.time {
+    font-size: 0.875rem;
+    letter-spacing: 1px;
+    text-align: right;
+    max-width: 60%;
+}
+
+.hours-item.note .time {
+    font-size: 0.75rem;
+    line-height: 1.6;
+}
+
+/* ========================================
+   MENUS SECTION
+   ======================================== */
+.menus-section {
+    background-color: var(--color-cream);
+    color: var(--color-black);
+    padding: 4rem 2rem;
+}
+
+.menus-section h3 {
+    text-align: center;
+    font-size: 1rem;
+    letter-spacing: 3px;
+    font-weight: 400;
+    margin-bottom: 3rem;
+}
+
+.menu-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.menu-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2rem;
+    border-top: 1px solid var(--color-black);
+    border-bottom: 1px solid var(--color-black);
+    text-decoration: none;
+    color: var(--color-black);
+    transition: var(--transition);
+}
+
+.menu-card:hover {
+    background-color: rgba(0, 0, 0, 0.05);
+}
+
+.menu-card span {
+    font-size: 0.875rem;
+    letter-spacing: 2px;
+    font-weight: 500;
+}
+
+/* ========================================
+   CTA BANNER
+   ======================================== */
+.cta-banner {
+    background-color: var(--color-black);
+    padding: 3rem 2rem;
+}
+
+.cta-content {
+    max-width: 900px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2rem 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.cta-text {
+    font-size: 1.125rem;
+    font-style: italic;
+    letter-spacing: 1px;
+}
+
+.cta-actions {
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+}
+
+.phone {
+    color: var(--color-white);
+    text-decoration: none;
+    font-size: 0.875rem;
+    letter-spacing: 2px;
+    transition: var(--transition);
+}
+
+.phone:hover {
+    opacity: 0.7;
+}
+
+.btn-secondary {
+    background-color: var(--color-white);
+    color: var(--color-black);
+    padding: 0.75rem 1.5rem;
+    text-decoration: none;
+    font-size: 0.75rem;
+    letter-spacing: 2px;
+    font-weight: 500;
+    transition: var(--transition);
+    display: inline-block;
+}
+
+.btn-secondary:hover {
+    background-color: var(--color-gray-light);
+}
+
+/* ========================================
+   EVENTS SECTION
+   ======================================== */
+.events-section {
+    background-color: var(--color-cream);
+    color: var(--color-black);
+    padding: 4rem 2rem;
+}
+
+.events-section h3 {
+    text-align: center;
+    font-size: 1rem;
+    letter-spacing: 3px;
+    font-weight: 400;
+    margin-bottom: 3rem;
+}
+
+.event-card {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 4rem;
+    border: 1px solid var(--color-black);
+    text-align: center;
+}
+
+.event-time {
+    font-size: 0.75rem;
+    letter-spacing: 2px;
+    margin-bottom: 2rem;
+}
+
+.event-title {
+    font-size: 1.5rem;
+    letter-spacing: 3px;
+    font-weight: 400;
+    margin-bottom: 2rem;
+}
+
+.event-description {
+    font-size: 1rem;
+    line-height: 1.8;
+    margin-bottom: 2rem;
+    font-weight: 300;
+}
+
+.btn-link {
+    color: var(--color-black);
+    text-decoration: none;
+    font-size: 0.75rem;
+    letter-spacing: 2px;
+    font-weight: 500;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid var(--color-black);
+    display: inline-block;
+    transition: var(--transition);
+}
+
+.btn-link:hover {
+    opacity: 0.7;
+}
+
+/* ========================================
+   MORE DINING SECTION
+   ======================================== */
+.more-dining {
+    background-color: var(--color-cream);
+    color: var(--color-black);
+    padding: 4rem 2rem 6rem 2rem;
+}
+
+.more-dining h3 {
+    text-align: center;
+    font-size: 1rem;
+    letter-spacing: 3px;
+    font-weight: 400;
+    margin-bottom: 3rem;
+}
+
+.dining-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.dining-card {
+    background-color: var(--color-white);
+    text-align: center;
+    transition: var(--transition);
+}
+
+.dining-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.dining-image {
+    width: 100%;
+    height: 250px;
+    overflow: hidden;
+}
+
+.dining-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: var(--transition);
+}
+
+.dining-card:hover .dining-image img {
+    transform: scale(1.05);
+}
+
+.dining-card h4 {
+    font-size: 1.125rem;
+    letter-spacing: 2px;
+    font-weight: 400;
+    margin: 2rem 1.5rem 1rem 1.5rem;
+}
+
+.dining-card p {
+    font-size: 0.875rem;
+    line-height: 1.6;
+    margin: 0 1.5rem 2rem 1.5rem;
+    font-weight: 300;
+}
+
+.dining-card .btn-link {
+    margin-bottom: 2rem;
+}
+
+/* ========================================
+   RESPONSIVE DESIGN
+   ======================================== */
+@media (max-width: 1200px) {
+    .nav-center {
+        gap: 1rem;
+    }
+    
+    .nav-center a {
+        font-size: 0.7rem;
+    }
+}
+
+@media (max-width: 992px) {
+    .nav-container {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    
+    .nav-center {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+    }
+    
+    .title {
+        font-size: 3.5rem;
+    }
+    
+    .reservation-form {
+        flex-wrap: wrap;
+    }
+    
+    .cta-content {
+        flex-direction: column;
+        gap: 1.5rem;
+        text-align: center;
+    }
+}
+
+@media (max-width: 768px) {
+    .title {
+        font-size: 2.5rem;
+        letter-spacing: 4px;
+    }
+    
+    .hero-nav {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    
+    .reservation-box {
+        padding: 2rem;
+    }
+    
+    .event-card {
+        padding: 2rem;
+    }
+    
+    .dining-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 576px) {
+    .nav-center a {
+        font-size: 0.65rem;
+        padding: 0.25rem 0;
+    }
+    
+    .hotel-name h1 {
+        font-size: 0.7rem;
+    }
+    
+    .title {
+        font-size: 2rem;
+    }
+    
+    .reservation-form {
+        flex-direction: column;
+    }
+    
+    .btn-primary {
+        width: 100%;
+    }
+}
